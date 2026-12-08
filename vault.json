@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "salt": "BASE64_ENCODED_VALUE",
+  "nonce": "BASE64_ENCODED_VALUE",
+  "ciphertext": "ENCRYPTED_DATA"
+}
